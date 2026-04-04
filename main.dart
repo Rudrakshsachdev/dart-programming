@@ -13,6 +13,10 @@ void main() {
   int someval = 5;
 
   print(someval.isOdd);
+
+
+  int? name1;
+  print(name1);
 }
 
 void mainfile() {
